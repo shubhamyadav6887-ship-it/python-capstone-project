@@ -1,0 +1,11 @@
+Student_ID,Name,Maths,Python,Data_Science,Computer_Science,Web_Development,Total_Marks,Percentage,Grade,Result
+101,Aarav,85,90,88,92,80,435,87.0,A,Pass
+102,Riya,72,80,75,78,85,390,78.0,B,Pass
+103,Rahul,45,50,48,55,60,258,51.6,D,Pass
+104,Priya,90,95,92,94,89,460,92.0,A+,Pass
+105,Aman,65,70,68,72,75,350,70.0,B,Pass
+106,Sneha,88,85,90,87,92,442,88.4,A,Pass
+107,Karan,55,60,58,62,65,300,60.0,C,Pass
+108,Ananya,78,82,80,85,88,413,82.6,A,Pass
+109,Arjun,92,96,94,91,95,468,93.6,A+,Pass
+110,Neha,60,65,62,67,70,324,64.8,C,Pass
